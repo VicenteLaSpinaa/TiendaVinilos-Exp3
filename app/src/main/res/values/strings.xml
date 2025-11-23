@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TiendaVinilos</string>
+    <string name="welcome_user">¡Bienvenido, %1$s!</string>
+    <string name="user_generic">Usuario</string>
+
+    <!-- Register strings -->
+    <string name="register_title">Crear Cuenta</string>
+    <string name="register_subtitle">Regístrate para comenzar</string>
+    <string name="hint_full_name">Nombre completo</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_confirm_password">Confirmar contraseña</string>
+    <string name="btn_register">Registrarse</string>
+    <string name="txt_back_to_login">¿Ya tienes cuenta? Iniciar Sesión</string>
+
+    <!-- Login strings -->
+    <string name="app_title_login">🎵 Tienda de Vinilos</string>
+    <string name="login_subtitle">Inicia sesión en tu cuenta</string>
+    <string name="btn_login">Iniciar Sesión</string>
+    <string name="txt_create_account">¿No tienes cuenta? Crear Usuario</string>
+
+    <!-- Menu strings -->
+    <string name="menu_title">Menú Principal</string>
+    <string name="welcome_simple">¡Bienvenido!</string>
+    <string name="btn_logout">Cerrar Sesión</string>
+
+    <!-- Splash strings -->
+    <string name="splash_emoji">🎵</string>
+    <string name="splash_title">Tienda de Vinilos</string>
+
+    <!-- Profile strings -->
+    <string name="profile_title">Perfil</string>
+    <string name="label_name">Nombre:</string>
+    <string name="label_email">Email:</string>
+    <string name="label_role">Rol:</string>
+    <string name="label_status">Estado:</string>
+    <string name="dash">—</string>
+    <string name="btn_back">Volver</string>
+
+    <!-- Home strings -->
+    <string name="search_hint_products">Buscar productos</string>
+    <string name="fab_add_product_cd">Agregar producto</string>
+    <string name="title_delete_product">Eliminar producto</string>
+    <string name="msg_delete_product_confirm">¿Seguro que deseas eliminar este producto?</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="access_restricted">Acceso restringido</string>
+    <string name="pick_images">Seleccionar imágenes</string>
+    <string name="product_created">Producto creado</string>
+    <string name="invalid_product">Producto inválido</string>
+    <string name="unnamed_product">Producto sin nombre</string>
+
+    <!-- Cart strings -->
+    <string name="cart_title">Carrito de Compras</string>
+    <string name="cart_empty">Tu carrito está vacío</string>
+    <string name="cart_total">Total:</string>
+    <string name="btn_checkout">Proceder al Pago</string>
+    <string name="btn_continue_shopping">Seguir Comprando</string>
+    <string name="add_to_cart">Agregar al Carrito</string>
+    <string name="added_to_cart">Producto agregado al carrito</string>
+    <string name="remove_from_cart">Eliminar del carrito</string>
+    <string name="removed_from_cart">Producto eliminado del carrito</string>
+    <string name="cart_item_count">(%1$d)</string>
+
+    <!-- Checkout strings -->
+    <string name="checkout_title">Resumen del Pedido</string>
+    <string name="checkout_subtitle">Revisa tu compra antes de confirmar</string>
+    <string name="btn_confirm_order">Confirmar Pedido</string>
+    <string name="payment_method">Método de Pago</string>
+    <string name="payment_simulated">Pago Simulado (Tarjeta)</string>
+    <string name="order_summary">Resumen del Pedido</string>
+    <string name="products_in_order">Productos en tu pedido:</string>
+    <string name="processing_order">Procesando pedido…</string>
+
+    <!-- Order strings -->
+    <string name="order_created_success">¡Pedido creado exitosamente!</string>
+    <string name="order_error">Error al crear el pedido</string>
+    <string name="order_number">Pedido #%1$d</string>
+    <string name="my_orders">Mis Pedidos</string>
+    <string name="no_orders">No tienes pedidos aún</string>
+    <string name="order_status_pendiente">Pendiente</string>
+    <string name="order_status_confirmado">Confirmado</string>
+    <string name="order_status_rechazado">Rechazado</string>
+    <string name="order_status_enviado">Enviado</string>
+    <string name="order_user_label">Usuario ID: %1$d</string>
+    <string name="order_product_count">%1$d producto(s)</string>
+    <string name="order_no_date">Sin fecha</string>
+
+    <!-- Admin Order strings -->
+    <string name="admin_orders_title">Gestionar Pedidos</string>
+    <string name="btn_accept_order">Aceptar</string>
+    <string name="btn_reject_order">Rechazar</string>
+    <string name="order_accepted">Pedido aceptado y marcado como enviado</string>
+    <string name="order_rejected">Pedido rechazado</string>
+
+    <!-- Product Detail strings - Darkroom Hi-Fi -->
+    <string name="detail_title">Detalle del Vinilo</string>
+    <string name="btn_prev">Anterior</string>
+    <string name="btn_next">Siguiente</string>
+    <string name="label_genre">Género</string>
+    <string name="label_stock">Stock</string>
+    <string name="btn_add_to_cart">Agregar al Carrito</string>
+
+    <!-- Create/Edit Product strings - Darkroom Hi-Fi -->
+    <string name="create_product_title">Crear Producto</string>
+    <string name="section_product_info">Información del Producto</string>
+    <string name="section_images">Imágenes (Máx 5)</string>
+    <string name="hint_name">Nombre del Vinilo</string>
+    <string name="hint_artist">Artista</string>
+    <string name="hint_genre">Género</string>
+    <string name="hint_price">Precio</string>
+    <string name="hint_stock">Stock</string>
+    <string name="hint_images_limit">Selecciona hasta 5 imágenes del vinilo</string>
+    <string name="btn_pick_images">Seleccionar Imágenes</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_create">Crear Producto</string>
+
+    <!-- Image selection messages -->
+    <string name="images_selected_count">%1$d / %2$d imágenes</string>
+    <string name="images_limit_exceeded">Se seleccionaron %1$d imágenes. Solo se usarán las primeras %2$d.</string>
+    <string name="images_selected">%1$d imagen(es) seleccionada(s)</string>
+    <string name="one_image_selected">1 imagen seleccionada</string>
+
+    <!-- Admin Panel -->
+    <string name="admin_panel_title">Panel de Administración</string>
+    <string name="tab_products">Productos</string>
+    <string name="tab_users">Usuarios</string>
+    <string name="tab_orders">Pedidos</string>
+    <string name="search_hint_users">Buscar usuarios...</string>
+    <string name="search_hint_orders">Buscar pedidos...</string>
+    <string name="fab_add_user_cd">Agregar usuario</string>
+</resources>

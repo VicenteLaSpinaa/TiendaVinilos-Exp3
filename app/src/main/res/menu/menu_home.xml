@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_cart"
+        android:icon="@drawable/ic_cart"
+        android:title="@string/cart_title"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_admin_panel"
+        android:title="@string/admin_panel_title"
+        android:visible="false"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_profile"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="@string/profile_title"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel"
+        android:iconTint="@color/text_white"
+        android:title="@string/btn_logout"
+        app:iconTint="@color/text_white"
+        app:showAsAction="always" />
+</menu>

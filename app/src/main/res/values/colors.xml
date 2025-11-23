@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- DARKROOM HI-FI THEME - Premium Dark Mode                    -->
+    <!-- Filosofía: Minimalista, Nocturno, Enfocado en la Música     -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- Colores Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- BACKGROUNDS - Negro Mate y Azul Medianoche                  -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <color name="background_darkroom">#121212</color>              <!-- Negro Mate Principal -->
+    <color name="background_midnight">#050510</color>              <!-- Azul Medianoche Alternativo -->
+    <color name="background_primary">#121212</color>               <!-- Fondo Principal -->
+    <color name="background_secondary">#1A1A1A</color>             <!-- Fondo Secundario -->
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- SURFACES - Gris Carbón para Cards y Barras                  -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <color name="surface_carbon">#1E1E1E</color>                   <!-- Gris Carbón Principal -->
+    <color name="surface_elevated">#252525</color>                 <!-- Superficie Elevada -->
+    <color name="surface_card">#1E1E1E</color>                     <!-- Cards -->
+    <color name="surface_toolbar">#1E1E1E</color>                  <!-- Toolbars -->
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- ACCENTS - Dorado Champán (Lujo) y Cian Neón (Tecnológico)  -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <color name="accent_gold">#D4AF37</color>                      <!-- Dorado Champán - Acento Primario -->
+    <color name="accent_gold_dark">#B8962E</color>                 <!-- Dorado Oscuro -->
+    <color name="accent_gold_light">#E4C868</color>                <!-- Dorado Claro -->
+
+    <color name="accent_copper">#B87333</color>                    <!-- Cobre - Alternativo -->
+    <color name="accent_cyan">#00FFFF</color>                      <!-- Cian Neón - Acento Secundario -->
+    <color name="accent_cyan_subtle">#33CCCC</color>               <!-- Cian Sutil -->
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- TEXT COLORS - Alto Contraste para Legibilidad               -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <color name="text_white">#FFFFFF</color>                       <!-- Blanco Puro - Títulos -->
+    <color name="text_pearl">#B0B0B0</color>                       <!-- Gris Perla - Subtítulos -->
+    <color name="text_dim">#808080</color>                         <!-- Gris Tenue - Hints -->
+    <color name="text_on_gold">#121212</color>                     <!-- Texto sobre Dorado -->
+    <color name="text_on_cyan">#121212</color>                     <!-- Texto sobre Cian -->
+
+    <!-- Aliases para compatibilidad -->
+    <color name="text_primary">@color/text_white</color>
+    <color name="text_secondary">@color/text_pearl</color>
+    <color name="text_hint">@color/text_dim</color>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- SEMANTIC COLORS - Mensajes y Estados                        -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <color name="success">#4CAF50</color>
+    <color name="app_error">#FF4444</color>
+    <color name="warning">#FFA726</color>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- BORDERS & DIVIDERS - Sutiles con Transparencia             -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <color name="border_subtle">#33FFFFFF</color>                  <!-- Blanco 20% - Bordes Sutiles -->
+    <color name="border_gold">#33D4AF37</color>                    <!-- Dorado 20% -->
+    <color name="divider">#1AFFFFFF</color>                        <!-- Blanco 10% - Divisores -->
+    <color name="overlay_dim">#80000000</color>                    <!-- Negro 50% - Overlays -->
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- LEGACY COLORS (mantener compatibilidad)                     -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <color name="orange_primary">@color/accent_gold</color>
+    <color name="orange_primary_dark">@color/accent_gold_dark</color>
+    <color name="orange_primary_light">@color/accent_gold_light</color>
+    <color name="orange_accent">@color/accent_cyan</color>
+    <color name="orange_accent_light">@color/accent_cyan_subtle</color>
+    <color name="background">@color/background_primary</color>
+    <color name="background_card">@color/surface_card</color>
+    <color name="surface">@color/surface_card</color>
+    <color name="text_on_orange">@color/text_on_gold</color>
+    <color name="border_light">@color/border_subtle</color>
+    <color name="shadow">#00000000</color>                         <!-- Sin sombras en Darkroom -->
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orange_primary">#FF8C61</color>
+    <color name="orange_primary_dark">#FF6B35</color>
+    <color name="orange_primary_light">#FFB074</color>
+
+    <color name="orange_accent">#FFB74D</color>
+    <color name="orange_accent_light">#FFCC80</color>
+
+    <color name="background_primary">#121212</color>
+    <color name="background_secondary">#1E1E1E</color>
+    <color name="background_card">#2C2C2C</color>
+
+    <color name="text_primary">#E5E7EB</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="text_hint">#6B7280</color>
+    <color name="text_on_orange">#FFFFFF</color>
+
+    <color name="success">#66BB6A</color>
+    <color name="app_error">#EF5350</color>
+    <color name="warning">#FFA726</color>
+
+    <color name="divider">#3F3F3F</color>
+    <color name="border_light">#4A4A4A</color>
+
+    <color name="shadow">#66000000</color>
+</resources>
+

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_screen">24dp</dimen>
+    <dimen name="spacing_section">16dp</dimen>
+    <dimen name="spacing_item">12dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_xsmall">4dp</dimen>
+
+    <!-- Logo sizes -->
+    <dimen name="logo_size_large">200dp</dimen>
+    <dimen name="logo_size_medium">160dp</dimen>
+    <dimen name="logo_padding_large">16dp</dimen>
+    <dimen name="logo_padding_medium">14dp</dimen>
+
+    <!-- Components -->
+    <dimen name="button_height_primary">60dp</dimen>
+    <dimen name="corner_radius_button">8dp</dimen>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- TEXT SIZES - Darkroom Hi-Fi Typography                      -->
+    <!-- Grandes, delgados, elegantes con letter spacing aumentado   -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <dimen name="text_size_display">36sp</dimen>
+    <dimen name="text_size_headline">32sp</dimen>
+    <dimen name="text_size_title_large">28sp</dimen>
+    <dimen name="text_size_title">20sp</dimen>
+    <dimen name="text_size_subtitle">16sp</dimen>
+    <dimen name="text_size_body">16sp</dimen>
+    <dimen name="text_size_button">16sp</dimen>
+    <dimen name="text_size_caption">14sp</dimen>
+    <dimen name="text_size_overline">12sp</dimen>
+
+    <!-- Card Text Sizes -->
+    <dimen name="text_size_card_title">18sp</dimen>
+    <dimen name="text_size_card_subtitle">14sp</dimen>
+    <dimen name="text_size_card_body">14sp</dimen>
+    <dimen name="text_size_card_price">24sp</dimen>
+
+    <!-- Additional text sizes (legacy) -->
+    <dimen name="text_size_xlarge">24sp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_small">14sp</dimen>
+    <dimen name="text_size_tiny">12sp</dimen>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- LETTER SPACING - Para estilo sofisticado                    -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <item name="letter_spacing_large" type="dimen" format="float">0.08</item>
+    <item name="letter_spacing_medium" type="dimen" format="float">0.05</item>
+    <item name="letter_spacing_normal" type="dimen" format="float">0.03</item>
+    <item name="letter_spacing_small" type="dimen" format="float">0.02</item>
+
+    <!-- Padding -->
+    <dimen name="padding_standard">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+
+    <!-- Margin -->
+    <dimen name="margin_standard">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_tiny">4dp</dimen>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- ELEVATION - Darkroom Style (sin elevación)                  -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_standard">0dp</dimen>
+    <dimen name="elevation_small">0dp</dimen>
+
+    <!-- Bordes en lugar de sombras -->
+    <dimen name="border_width_subtle">1dp</dimen>
+    <dimen name="border_width_medium">2dp</dimen>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- CORNER RADIUS - Formas suaves                               -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <dimen name="corner_radius_large">16dp</dimen>
+    <dimen name="corner_radius_medium">12dp</dimen>
+    <dimen name="corner_radius_small">8dp</dimen>
+
+    <!-- Corner Radius -->
+    <dimen name="corner_radius_standard">8dp</dimen>
+</resources>
+

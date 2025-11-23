@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- DARKROOM HI-FI THEME                                        -->
+    <!-- Premium Dark Mode - Minimalista, Nocturno, Enfocado        -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <style name="Theme.TiendaVinilos" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- ═════════════ COLORES PRINCIPALES ═════════════ -->
+        <item name="colorPrimary">@color/accent_gold</item>
+        <item name="colorPrimaryVariant">@color/accent_gold_dark</item>
+        <item name="colorOnPrimary">@color/text_on_gold</item>
+
+        <item name="colorSecondary">@color/accent_cyan</item>
+        <item name="colorSecondaryVariant">@color/accent_cyan_subtle</item>
+        <item name="colorOnSecondary">@color/text_on_cyan</item>
+
+        <item name="android:colorBackground">@color/background_primary</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_white</item>
+        <item name="colorOnBackground">@color/text_white</item>
+
+        <item name="colorError">@color/app_error</item>
+
+        <!-- ═════════════ TIPOGRAFÍA GLOBAL ═════════════ -->
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="fontFamily">sans-serif-light</item>
+        <item name="android:textColorPrimary">@color/text_white</item>
+        <item name="android:textColorSecondary">@color/text_pearl</item>
+        <item name="android:textColorHint">@color/text_dim</item>
+
+        <!-- ═════════════ ESTILOS DE COMPONENTES ═════════════ -->
+        <item name="materialButtonStyle">@style/Widget.TiendaVinilos.Button</item>
+        <item name="textInputStyle">@style/Widget.TiendaVinilos.TextInputLayout</item>
+        <item name="materialCardViewStyle">@style/Widget.TiendaVinilos.Card</item>
+
+        <!-- ═════════════ STATUS BAR Y NAVIGATION BAR ═════════════ -->
+        <item name="android:statusBarColor">@color/surface_toolbar</item>
+        <item name="android:navigationBarColor">@color/background_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- ═════════════ WINDOW PROPERTIES ═════════════ -->
+        <item name="android:windowBackground">@color/background_primary</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+
+        <!-- ═════════════ MENU TEXT COLOR Y ICONOS ═════════════ -->
+        <!-- Texto de items del menú (ej: "Cerrar Sesión") -->
+        <item name="actionMenuTextColor">@color/text_white</item>
+        <item name="android:textColorPrimary">@color/text_white</item>
+        <item name="android:textColorSecondary">@color/text_white</item>
+
+        <!-- Ícono de overflow (3 puntitos) y otros íconos del menú -->
+        <item name="colorControlNormal">@color/text_white</item>
+        <item name="android:textColorPrimaryInverse">@color/text_white</item>
+
+        <!-- Tema del ActionBar/Toolbar para íconos blancos -->
+        <item name="actionOverflowButtonStyle">@style/Widget.TiendaVinilos.OverflowButton</item>
+    </style>
+
+    <!-- ═════════════════════════════════════════════════════════ -->
+    <!-- BOTONES - Estilo Darkroom Hi-Fi                           -->
+    <!-- Filled con fondos de color sólido, sin elevación,        -->
+    <!-- tipografía ligera con letter spacing aumentado            -->
+    <!-- ═════════════════════════════════════════════════════════ -->
+
+    <!-- Botón Principal - Dorado Sólido (Estilo Premium) -->
+    <style name="Widget.TiendaVinilos.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/text_on_gold</item>
+        <item name="backgroundTint">@color/accent_gold</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="rippleColor">@color/accent_gold_light</item>
+
+        <!-- Tipografía Darkroom -->
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textSize">16sp</item>
+
+        <!-- Padding -->
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+
+        <!-- Sin elevación (Darkroom) -->
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Botón Secundario - Cian Sólido -->
+    <style name="Widget.TiendaVinilos.Button.Outlined" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/text_on_cyan</item>
+        <item name="backgroundTint">@color/accent_cyan</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="rippleColor">@color/accent_cyan_subtle</item>
+
+        <!-- Tipografía -->
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Botón de Texto - Minimalista -->
+    <style name="Widget.TiendaVinilos.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/text_pearl</item>
+        <item name="rippleColor">@color/border_subtle</item>
+
+        <!-- Tipografía -->
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-thin</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <!-- Botón Eliminar - Rojo Sólido -->
+    <style name="Widget.TiendaVinilos.Button.Delete" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/app_error</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="rippleColor">#FF6666</item>
+
+        <!-- Tipografía -->
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- ═════════════════════════════════════════════════════════ -->
+    <!-- TEXT INPUT LAYOUT - Darkroom Style                        -->
+    <!-- ═════════════════════════════════════════════════════════ -->
+    <style name="Widget.TiendaVinilos.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <!-- Colores -->
+        <item name="boxStrokeColor">@color/accent_gold</item>
+        <item name="hintTextColor">@color/text_pearl</item>
+        <item name="android:textColorHint">@color/text_dim</item>
+
+        <!-- Formas -->
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+
+        <!-- Tipografía -->
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <!-- ═════════════════════════════════════════════════════════ -->
+    <!-- CARDS - Estilo Darkroom Hi-Fi                             -->
+    <!-- Sin elevación, con borde sutil para separar del fondo     -->
+    <!-- ═════════════════════════════════════════════════════════ -->
+    <style name="Widget.TiendaVinilos.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">@color/surface_card</item>
+
+        <!-- Borde sutil para separar del fondo negro -->
+        <item name="strokeColor">@color/border_subtle</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- ═════════════════════════════════════════════════════════ -->
+    <!-- TOOLBAR - Minimalista Oscura                              -->
+    <!-- ═════════════════════════════════════════════════════════ -->
+    <style name="Widget.TiendaVinilos.Toolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/surface_toolbar</item>
+        <item name="titleTextColor">@color/text_white</item>
+        <item name="android:elevation">0dp</item>
+
+        <!-- Tipografía -->
+        <item name="titleTextAppearance">@style/TextAppearance.TiendaVinilos.Toolbar</item>
+
+        <!-- ICONOS BLANCOS: Overflow (3 puntitos), navegación, etc -->
+        <item name="colorControlNormal">@color/text_white</item>
+        <item name="android:textColorPrimary">@color/text_white</item>
+        <item name="android:textColorSecondary">@color/text_white</item>
+    </style>
+
+    <!-- ═════════════════════════════════════════════════════════ -->
+    <!-- TEXT APPEARANCES - Tipografía Darkroom                    -->
+    <!-- ═════════════════════════════════════════════════════════ -->
+
+    <!-- Títulos - Grandes, Delgados, Elegantes -->
+    <style name="TextAppearance.TiendaVinilos.Headline" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:fontFamily">sans-serif-thin</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+
+    <style name="TextAppearance.TiendaVinilos.Title" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <!-- Subtítulos - Gris Perla -->
+    <style name="TextAppearance.TiendaVinilos.Subtitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textColor">@color/text_pearl</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Body - Texto Regular -->
+    <style name="TextAppearance.TiendaVinilos.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textColor">@color/text_pearl</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Toolbar Title -->
+    <style name="TextAppearance.TiendaVinilos.Toolbar" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <!-- Tab Text Appearance -->
+    <style name="TextAppearance.TiendaVinilos.Tab" parent="TextAppearance.Design.Tab">
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textSize">14sp</item>
+        <item name="textAllCaps">false</item>
+    </style>
+
+    <!-- Overflow Button (3 puntitos) - BLANCO -->
+    <style name="Widget.TiendaVinilos.OverflowButton" parent="Widget.AppCompat.ActionButton.Overflow">
+        <item name="android:tint">@color/text_white</item>
+        <item name="tint">@color/text_white</item>
+    </style>
+
+</resources>
